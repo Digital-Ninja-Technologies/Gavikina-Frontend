@@ -16,25 +16,25 @@ const CONTACT_METHODS = [
 	{
 		icon: Phone,
 		label: "Phone",
-		value: "0800 428 4546",
+		value: "+234 913 222 2384",
 		note: "Mon–Sat, 8am to 6pm",
 	},
 	{
 		icon: MessageCircle,
 		label: "WhatsApp",
-		value: "+234 803 000 0000",
+		value: "+234 913 222 2384",
 		note: "Fastest for photos of your board or roof",
 	},
 	{
 		icon: Mail,
 		label: "Email",
-		value: "hello@gavikinaenergy.com",
+		value: "info@gavikinaenergy.com",
 		note: "Replied the same working day",
 	},
 	{
 		icon: MapPin,
 		label: "Office",
-		value: "14 Adeola Odeku Street, Victoria Island, Lagos",
+		value: "121 Lawanson Road, Lagos",
 		note: "Visits by appointment",
 	},
 ];
@@ -108,19 +108,17 @@ function Contact() {
 
 					<div className="overflow-hidden rounded-2xl border border-navy/10 bg-cream">
 						<iframe
-							title="Map of 14 Adeola Odeku Street, Victoria Island, Lagos"
-							src="https://www.openstreetmap.org/export/embed.html?bbox=3.4141%2C6.4231%2C3.4291%2C6.4331&layer=mapnik&marker=6.4281%2C3.4216"
+							title="Map of 121 Lawanson Road, Lagos"
+							src="https://www.openstreetmap.org/export/embed.html?bbox=3.3506%2C6.4965%2C3.3656%2C6.5065&layer=mapnik&marker=6.5015%2C3.3581"
 							loading="lazy"
 							className="block h-64 w-full border-0"
 						/>
 						<div className="flex flex-wrap items-center justify-between gap-4 bg-white p-5">
 							<div>
 								<div className="text-sm font-semibold tracking-tight text-navy">
-									14 Adeola Odeku Street
+									121 Lawanson Road
 								</div>
-								<div className="mt-0.5 text-xs text-navy/60">
-									Victoria Island, Lagos
-								</div>
+								<div className="mt-0.5 text-xs text-navy/60">Lagos</div>
 							</div>
 							<Button
 								variant="outline"
@@ -128,7 +126,7 @@ function Contact() {
 								nativeButton={false}
 								render={
 									<a
-										href="https://www.openstreetmap.org/?mlat=6.4281&mlon=3.4216#map=17/6.4281/3.4216"
+										href="https://www.openstreetmap.org/?mlat=6.5015&mlon=3.3581#map=17/6.5015/3.3581"
 										target="_blank"
 										rel="noopener noreferrer"
 									/>

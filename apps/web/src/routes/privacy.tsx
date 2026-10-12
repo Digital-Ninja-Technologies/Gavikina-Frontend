@@ -79,11 +79,11 @@ function Privacy() {
 					<p className="mt-2 text-sm leading-loose text-navy/70 sm:text-[15.5px]">
 						Gavikina Nigeria Limited (trading as Gavikina Energy)
 						<br />
-						14 Adeola Odeku Street, Victoria Island, Lagos, Nigeria
+						121 Lawanson Road, Lagos, Nigeria
 						<br />
-						Email: hello@gavikinaenergy.com
+						Email: info@gavikinaenergy.com
 						<br />
-						Phone: 0800 428 4546
+						Phone: +234 913 222 2384
 					</p>
 				</div>
 			</div>
